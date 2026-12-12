@@ -19,6 +19,10 @@ Vallejo Model Color Mahogany Brown - Doombull Brown
 Vallejo Model Color Olive Green - Straken Green
 Speedpaint Highlord Blue - Asurmen Blue
 
+ Vallejo Metal Color Gold (77.725) - Sycorax Bronze (Citadel Layer)
+ Vallejo Metal Color Gold (77.725) - Runelord Brass
+ Vallejo Metal Color Gold (77.725) - Liberator Gold
+
 
 Caledor Sky	- Vallejo Model Color Magic Blue (021)
 Caledor Sky	- Vallejo Model Color Flat Blue
@@ -64,3 +68,6 @@ Dark Sea Grey	AK - Mechanicus Standard Grey (Darker)
 Dark Sea Grey	AK - Stormvermin Fur (Warmer)
 Silver Grey		AK - Wraithbone
 
+
+ Scale75 Metal 'n' Alchemy Elven Gold SC-74 - Sigmarite (Citadel Dry)
+ Scale75 Metal 'n' Alchemy Elven Gold SC-74 - Gehenna Gold
