@@ -8,4 +8,5 @@ Priming: Grey Seer
 3) Colour to Metallisize
     Example: Luxion Purple, Iyanden Yellow
 4) Shade painting over the colours to shade (Purple/Gold/Flesh/etc)
+--Druchii violet in this case
 
